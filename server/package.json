@@ -7,11 +7,11 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon"
   },
-  "nodemonConfig":{
-     "watch": [
+  "nodemonConfig": {
+    "watch": [
       "src"
     ],
-    "exec": "tsc && node ./dist/main.js",
+    "exec": "tsc && node ./dist/server/src/main.js",
     "ext": "ts,js,json"
   },
   "keywords": [],
@@ -21,11 +21,13 @@
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
+    "@types/mongoose": "^5.11.96",
     "@types/node": "^25.0.3",
     "nodemon": "^3.1.11",
     "typescript": "^5.9.3"
